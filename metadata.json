@@ -1,0 +1,5 @@
+{
+  "name": "Mobile POS System",
+  "description": "A mobile-first point of sale system with CSV product import, searchable catalog, and PDF receipt generation supporting cash, card, and cheque sales.",
+  "requestFramePermissions": []
+}
